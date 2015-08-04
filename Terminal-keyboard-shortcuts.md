@@ -1,3 +1,5 @@
+Common keyboard shortcuts on modern Unix terminals. Some are interpreted by the terminal emulator, most by an interactive shell.
+
 Hold `Ctrl`+  
 
 `q`: DC1 / XON  
