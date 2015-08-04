@@ -1,4 +1,4 @@
-Hold `Control`+  
+Hold `Ctrl`+  
 
 `q`: DC1 / XON  
 `w`: delete word  
