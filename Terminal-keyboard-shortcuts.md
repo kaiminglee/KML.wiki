@@ -1,32 +1,32 @@
-Common keyboard shortcuts on modern Unix terminals. Some are interpreted by the terminal emulator, most by an interactive shell.
+Common keyboard shortcuts for bash and other readline applications on modern Unix terminals. 
 
 Hold `Ctrl`+  
 
-`q`: DC1 / XON  
-`w`: delete word  
-`e`: move to end of line  
-`r`: incremental search (backward)  
-`t`: transpose  
+`q`: DC1 / XON 
+`w`: unix-word-rubout
+`e`: end-of-line
+`r`: reverse-search-history
+`t`: transpose-chars 
 `y`: yank  
-`u`: delete line until start  
-`i`: HT / TAB  
+`u`: unix-line-discard
+`i`: complete
 `o`: execute and proceed  
-`p`: previous line  
+`p`: previous-history
 
-`a`: move to start of line  
-`s`: DC3 / XOFF  
-`d`: EOT / delete  
-`f`: move forward one character  
-`g`: BEL (bell)  
-`h`: BS (backspace)  
-`j`: LF (line feed)    
-`k`: delete line until end  
-`l`: clear screen  
+`a`: beginning-of-line
+`s`: DC3 / XOFF  forward-search-history
+`d`: EOT / delete-char
+`f`: forward-char
+`g`: BEL (bell)  / abort
+`h`: BS (backspace) / backward-char
+`j`: LF (line feed) / accept-line  
+`k`: kill-line
+`l`: clear-screen  
 
 `z`: SIGTSTP (suspend process)  
 `x`: jump between start of line and back  
 `c`: SIGINT (terminate program)  
-`v`: literal insert  
-`b`: move backward one character  
-`n`: next line  
-`m`: CR (carriage return)  
+`v`: quoted-insert  
+`b`: backward-char
+`n`: next-history
+`m`: CR (carriage return)  / accept-line
